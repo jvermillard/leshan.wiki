@@ -2,7 +2,7 @@ Most of the steps are taken from [http://central.sonatype.org/pages/apache-maven
 
 # Build
 
-First run "mvn clean install" for being sure you are not delivering a buildable release.
+First run "mvn clean install" for being sure you are delivering a buildable release.
 
 # Bump version
 
