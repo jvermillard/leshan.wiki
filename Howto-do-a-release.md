@@ -12,7 +12,7 @@ Build: mvn clean install
 
 Commit the new pom.xml with the bumped release version
 
-Tag the release: "git tag leshan-server-X.Y.Z"
+Tag the release: "git tag -s leshan-server-X.Y.Z"
 
 # Deploy
 
