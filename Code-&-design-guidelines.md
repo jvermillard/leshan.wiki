@@ -1,0 +1,15 @@
+This page try to collect all the Leshan development rules and good practices.
+
+## Code rules
+* license header on every source files
+* toString should be implemented using String format
+* throw IllegalArgumentException if a given method parameter is not following the contract (like a null value where it's illegal)
+* log using SLF4J facade, at rutime use Apache Log4J2
+* log as INFO, WARN, ERROR only low traffic messages (INFO is really only for "ok this component is started" but never for "I replied to  this request")
+* high traffic log as TRACE or DEBUG
+
+## Design guidelines
+* avoid extends for sharing code
+* try hard to limit dependencies and start-up time
+
+
