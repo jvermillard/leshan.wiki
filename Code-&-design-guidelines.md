@@ -14,9 +14,8 @@ This page try to collect all the Leshan development rules and good practices.
 
 ## Design guidelines
 * avoid class hierarchies: http://commandcenter.blogspot.com/2012/06/less-is-exponentially-more.html (search for "taxonomy") or the more javaish: http://www.javaworld.com/article/2073649/core-java/why-extends-is-evil.html
-
+* separate clearly what is API and what is implementation
 * try hard to limit dependencies and start-up time
 * simple code without comments is always better than convoluted code with a full page of javadoc
 * never optimize upfront: "premature optimization is the root of all evil"
-
 
