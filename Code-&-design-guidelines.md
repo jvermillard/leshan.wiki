@@ -12,6 +12,9 @@ This page try to collect all the Leshan development rules and good practices.
 * javadoc on every class for at least explaining it's purpose
 * javadoc on API public methods
 
+## Tests
+* explicit test name as a sentence in snake case not in camel case: not testSendMessage() but send_a_message_and_expect_a_response()
+
 ## Design guidelines
 * avoid class hierarchies: http://commandcenter.blogspot.com/2012/06/less-is-exponentially-more.html (search for "taxonomy") or the more javaish: http://www.javaworld.com/article/2073649/core-java/why-extends-is-evil.html
 * separate clearly what is API and what is implementation
