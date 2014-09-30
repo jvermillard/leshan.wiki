@@ -13,7 +13,7 @@ This page try to collect all the Leshan development rules and good practices.
 ## Design guidelines
 * avoid extends for sharing code
 * try hard to limit dependencies and start-up time
-* simple code without comments is always better than convoluted code with a page of javadoc
+* simple code without comments is always better than convoluted code with a full page of javadoc
 * never optimize upfront: "premature optimization is the root of all evil"
 
 
