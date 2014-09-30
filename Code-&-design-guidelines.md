@@ -2,6 +2,7 @@ This page try to collect all the Leshan development rules and good practices.
 
 ## Code rules
 * license header on every source files
+* format using the provided code formatter (.xml for eclipse)
 * toString should be implemented using String format
 * throw IllegalArgumentException if a given method parameter is not following the contract (like a null value where it's illegal)
 * log using SLF4J facade, at rutime use Apache Log4J2
