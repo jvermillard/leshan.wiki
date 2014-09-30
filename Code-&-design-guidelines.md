@@ -8,7 +8,8 @@ This page try to collect all the Leshan development rules and good practices.
 * log as INFO, WARN, ERROR only low traffic messages (INFO is really only for "ok this component is started" but never for "I replied to  this request")
 * high traffic log as TRACE or DEBUG
 * try hard to keep class and method names small
-
+* javadoc on every class for at least explaining it's purpose
+* javadoc on API public methods
 
 ## Design guidelines
 * avoid extends for sharing code
