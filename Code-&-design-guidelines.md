@@ -22,6 +22,9 @@ In eclipse just do "File->Import" pick "Existing projects" and point to the dire
 ## Tests
 * explicit test name as a sentence in snake case not in camel case: not testSendMessage() but send_a_message_and_expect_a_response()
 
+## Build
+* use "version" property in pom.xml only to avoid to duplicate it.
+
 ## Design guidelines
 * avoid class hierarchies: http://commandcenter.blogspot.com/2012/06/less-is-exponentially-more.html (search for "taxonomy") or the more javaish: http://www.javaworld.com/article/2073649/core-java/why-extends-is-evil.html
 * separate clearly what is API and what is implementation
