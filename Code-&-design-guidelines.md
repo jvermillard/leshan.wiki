@@ -1,6 +1,13 @@
 This page try to collect all the Leshan development rules and good practices.
 
+## Eclipse workspace setup
+
+At the  project root, run "mvn eclipse:eclipse" it will generate the project files and classpath with the correct code formater.
+
+In eclipse just do "File->Import" pick "Existing projects" and point to the directory where you cloned the Leshan project.
+
 ## Code rules
+
 * license header on every source files
 * format using the provided code formatter (.xml for eclipse)
 * toString should be implemented using String format
@@ -9,7 +16,7 @@ This page try to collect all the Leshan development rules and good practices.
 * log as INFO, WARN, ERROR only low traffic messages (INFO is really only for "ok this component is started" but never for "I replied to  this request")
 * high traffic log as TRACE or DEBUG
 * try hard to keep class and method names small
-* javadoc on every class for at least explaining it's purpose
+* javadoc on every class for at least explaining purpose
 * javadoc on API public methods
 
 ## Tests
@@ -21,4 +28,3 @@ This page try to collect all the Leshan development rules and good practices.
 * try hard to limit dependencies and start-up time
 * simple code without comments is always better than convoluted code with a full page of javadoc
 * never optimize upfront: "premature optimization is the root of all evil"
-
