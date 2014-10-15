@@ -31,3 +31,6 @@ In eclipse just do "File->Import" pick "Existing projects" and point to the dire
 * try hard to limit dependencies and start-up time
 * simple code without comments is always better than convoluted code with a full page of javadoc
 * never optimize upfront: "premature optimization is the root of all evil"
+
+## Git
+* avoid merge commits, rebase your work on top of the master before pushing a pull-request
