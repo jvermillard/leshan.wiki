@@ -6,7 +6,7 @@ First run "mvn clean install -Pall" for being sure you are delivering a buildabl
 
 # Bump version
 
-Set the release version with : "mvn versions:set -DnewVersion=X.Y.Z" (remove the "-SNAPSHOT" of the current version)
+Set the release version with : "mvn versions:set -DnewVersion=X.Y.Z -Pall" (remove the "-SNAPSHOT" of the current version)
 
 Build: mvn clean install -Pall
 
